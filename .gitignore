@@ -1,0 +1,5 @@
+# Runtime / local state produced by optional Python hooks
+.agents/session-data/
+.agents/artifacts/
+**/__pycache__/
+*.pyc
